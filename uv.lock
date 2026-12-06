@@ -70,6 +70,8 @@ dependencies = [
     { name = "numpy" },
     { name = "pandas" },
     { name = "scikit-learn" },
+    { name = "scipy" },
+    { name = "threadpoolctl" },
 ]
 
 [package.metadata]
@@ -80,6 +82,8 @@ requires-dist = [
     { name = "numpy", specifier = ">=2,<3" },
     { name = "pandas", specifier = ">=2.2.3,<3" },
     { name = "scikit-learn", specifier = ">=1.6,<1.8" },
+    { name = "scipy", specifier = ">=1.14,<2" },
+    { name = "threadpoolctl", specifier = ">=3.5,<4" },
 ]
 
 [[package]]

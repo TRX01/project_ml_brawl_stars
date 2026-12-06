@@ -1,0 +1,5 @@
+модель,настройки,Log Loss,ROC-AUC,Accuracy
+Dummy,prior,0.6934059896,0.5000000000,0.5086174697
+LogisticRegression,C=0.03; L2; lbfgs,0.6442804703,0.6712433904,0.6201910250
+DecisionTree,depth=6; leaf=30,0.6694322587,0.6189107900,0.5863080946
+RandomForest,60 trees; depth=12; leaf=20; max_features=sqrt,0.6788572415,0.6378481668,0.5863080946

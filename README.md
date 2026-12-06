@@ -3,7 +3,7 @@
 Прогноз вероятности победы команды 0 в бою 3×3. Прогноз делается после выбора бойцов обеими сторонами, но до начала боя. Одна строка после очистки — один уникальный матч, а не одна запись чьего-то журнала.
 
 - [Этап 2 — исходный EDA, аномалии и baseline](notebooks/01_eda.ipynb).
-- [Этап 3 — выполненный ноутбук с экспериментами и отчётом](notebooks/02_model_selection.ipynb).
+- Этап 3: [ноутбук с кодом и сохранёнными результатами](notebooks/02_model_selection.ipynb) · [скачать и открыть в браузере без Jupyter (HTML)](reports/stage3_readable.html). На первом экране — итог и оглавление; в конце — [сравнение четырёх моделей](reports/stage3_final_models.csv).
 - [Отчёт для сдачи (PDF, 2 страницы)](reports/03_experiments.pdf).
 - Таблицы: [первое сравнение](reports/stage3_validation.csv), [отбор на внутреннем окне](reports/stage3_feature_selection.csv), [финальное сравнение на validation](reports/stage3_features_validation.csv), [важность групп](reports/stage3_permutation.csv).
 
